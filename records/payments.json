@@ -1,0 +1,53 @@
+[
+  {
+    "id": "hold-4",
+    "ticket": "ticket-41",
+    "preapproved_cny": 112000,
+    "day": 4,
+    "account": "host"
+  },
+  {
+    "id": "debit-41",
+    "ticket": "ticket-41",
+    "minor": 20800,
+    "currency": "JPY",
+    "actual_cny": 102900,
+    "payer": "host",
+    "day": 5
+  },
+  {
+    "id": "paid-48",
+    "ticket": "ticket-48",
+    "minor": 32000,
+    "currency": "CNY",
+    "payer": "guest-a",
+    "day": 8
+  },
+  {
+    "id": "paid-55",
+    "ticket": "ticket-55",
+    "minor": 21000,
+    "currency": "CNY",
+    "payer": "guest-a",
+    "day": 9
+  },
+  {
+    "id": "partner-repay",
+    "ticket": "ticket-48",
+    "group": "partner",
+    "person": "guest-a",
+    "minor": 13500,
+    "currency": "CNY",
+    "state": "executed",
+    "day": 11
+  },
+  {
+    "id": "refund-41",
+    "ticket": "ticket-41",
+    "minor": 3600,
+    "currency": "JPY",
+    "actual_cny": 17100,
+    "received_by": "host",
+    "day": 12
+  }
+]

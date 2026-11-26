@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ticket-41",
+    "buyer": "host",
+    "currency": "JPY",
+    "lines": [
+      {
+        "origin_leg": "leg-arrive",
+        "minor": 15000
+      },
+      {
+        "origin_leg": "leg-transfer",
+        "minor": 7400
+      }
+    ],
+    "group_discount_minor": 1600,
+    "valid_on_both": true
+  },
+  {
+    "id": "r41-7",
+    "ticket": "ticket-41",
+    "observed_day": 7,
+    "actual": {
+      "leg-arrive": "used",
+      "leg-transfer": "void"
+    },
+    "new_ticket": "ticket-48"
+  },
+  {
+    "id": "ticket-48",
+    "origin_leg": "leg-transfer",
+    "currency": "CNY",
+    "minor": 32000,
+    "paid_by": "guest-a",
+    "covers": [
+      "leg-transfer",
+      "extra-1"
+    ],
+    "group_fee": 5000,
+    "transfer_receipt_cents": 27000
+  },
+  {
+    "id": "ticket-55",
+    "origin_leg": "leg-home",
+    "currency": "CNY",
+    "minor": 21000,
+    "paid_by": "guest-a",
+    "observed": "used"
+  },
+  {
+    "id": "refund-advice",
+    "ticket": "ticket-41",
+    "origin_leg": "leg-transfer",
+    "minor": 3600,
+    "currency": "JPY",
+    "state": "requested",
+    "day": 10
+  }
+]

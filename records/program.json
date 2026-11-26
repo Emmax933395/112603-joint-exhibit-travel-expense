@@ -1,0 +1,68 @@
+[
+  {
+    "id": "visit-31",
+    "person": "guest-a",
+    "legs": [
+      "leg-arrive",
+      "leg-transfer",
+      "leg-home"
+    ],
+    "presenter": "host",
+    "purpose": "interview"
+  },
+  {
+    "id": "host-budget",
+    "group": "host",
+    "remaining_cny": 570000,
+    "coverage": {
+      "leg-arrive": [
+        1,
+        1
+      ],
+      "leg-transfer": [
+        1,
+        1
+      ],
+      "leg-home": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "partner-budget",
+    "group": "partner",
+    "remaining_cny": 260000,
+    "coverage": {
+      "leg-home": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "other-allowance",
+    "person": "guest-a",
+    "leg": "leg-arrive",
+    "confirmed_for_cny": 42000,
+    "payer": "guest-institution"
+  },
+  {
+    "id": "office-change",
+    "visit": "visit-31",
+    "day": 8,
+    "changed_legs": {
+      "leg-transfer": {
+        "host": [
+          1,
+          2
+        ],
+        "partner": [
+          1,
+          2
+        ]
+      }
+    },
+    "personal_detour": "extra-1"
+  }
+]
